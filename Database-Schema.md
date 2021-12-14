@@ -1,1 +1,1 @@
-The database Schema
+![](https://imgur.com/a/bbUvvz3)
