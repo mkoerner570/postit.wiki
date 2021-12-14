@@ -11,5 +11,5 @@ Schema of the Postit database
 ## [MVP Feature List](https://github.com/mkoerner570/postit/wiki/MVP-Features)
 The list of important features for Postit
 
-## [Wire Frame] (https://github.com/mkoerner570/postit/wiki/Wire-Frames)
+## [Wire Frame](https://github.com/mkoerner570/postit/wiki/Wire-Frames)
 How Postit will be laid out
