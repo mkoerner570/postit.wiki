@@ -6,4 +6,7 @@ PostIt, a [Reddit](https://www.reddit.com/) clone, is an application that allows
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/mkoerner570/postit/wiki/Database-Schema)
-Schema of the Postit databse
+Schema of the Postit database
+
+## [MVP Feature List](https://github.com/mkoerner570/postit/wiki/MVP-Features)
+The list of important features for Postit
